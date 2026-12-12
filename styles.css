@@ -3,9 +3,9 @@
 --page-bg-fallback:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M0 0h8v1H0zM0 0h1v8H0z' fill='%23808080' fill-opacity='.22'/%3E%3C/svg%3E");
 --ui:"DotGothic16","MS Gothic","MS PGothic",Osaka,monospace;
 --mono:"Courier New",Courier,monospace;--serif:"Times New Roman",Times,serif}
-/* web-safe 216 colours only */
-[data-theme=night]{--wall:#003333;--frame:#336666;--panel:#003333;--inset:#000000;--ink:#CCFFFF;--dim:#99CCCC;--link:#66FFCC;--vlink:#CC99FF;--accent:#66FFCC;--hi:#99CCCC;--lo:#003333;--bar:#006666;--bar-ink:#FFFFFF}
-[data-theme=shibuya]{--wall:#CCFFFF;--frame:#FFFFCC;--panel:#FFFFFF;--inset:#CCFFFF;--ink:#003366;--dim:#666699;--link:#0066CC;--vlink:#993399;--accent:#009999;--hi:#FFFFFF;--lo:#6699CC;--bar:#99CCFF;--bar-ink:#003366}
+/* night = Tokyo Night, shibuya = bright pink */
+[data-theme=night]{--wall:#1a1b26;--frame:#24283b;--panel:#16161e;--inset:#0f0f14;--ink:#c0caf5;--dim:#9aa5ce;--link:#7aa2f7;--vlink:#bb9af7;--accent:#7dcfff;--hi:#565f89;--lo:#0f0f14;--bar:#3d59a1;--bar-ink:#c0caf5;--press:#a9b1d6}
+[data-theme=shibuya]{--wall:#ff8fc7;--frame:#ffc2e0;--panel:#fff0f7;--inset:#ffe0f0;--ink:#5a1038;--dim:#a83d78;--link:#cc0066;--vlink:#9b30c8;--accent:#cc0066;--hi:#ffffff;--lo:#e07aae;--bar:#e91e8c;--bar-ink:#ffffff;--press:#ffb3d9}
 [hidden]{display:none!important}
 html{background-color:var(--wall);background-image:var(--page-bg-image),var(--page-bg-fallback);background-repeat:repeat;background-attachment:fixed;scrollbar-color:var(--hi) var(--frame)}
 body{margin:0;font:16px/1.3 var(--ui);color:var(--ink);-webkit-font-smoothing:none;font-smooth:never;text-rendering:optimizeSpeed}
@@ -40,7 +40,7 @@ h4{margin:10px 0 3px;font:16px var(--ui);border-bottom:1px dotted var(--dim)}
 #side .dt{font-size:12px}
 .pal{padding:6px;display:grid;gap:4px}
 button{font:16px var(--ui);color:#000;background:#C0C0C0;border:2px solid;border-color:#FFF #404040 #404040 #FFF;padding:1px 6px;cursor:pointer;border-radius:0}
-button:active,button.on{border-color:#404040 #FFF #FFF #404040;background:#99CCCC}
+button:active,button.on{border-color:#404040 #FFF #FFF #404040;background:var(--press)}
 .btns{text-align:center;padding-bottom:4px}.btns img{margin:3px 0 0}
 pre{height:150px;overflow:auto;margin:0;padding:4px 6px;border:2px inset var(--hi);background:var(--inset);color:var(--ink);line-height:1.2;white-space:pre-wrap}
 #map{height:240px;border:2px inset var(--hi);background:var(--inset)}
