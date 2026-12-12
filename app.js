@@ -10,7 +10,7 @@ let saved;try{saved=localStorage.getItem('nm-theme')}catch(e){}
 setTheme(saved==='shibuya'?'shibuya':'night');
 
 /* panels */
-function show(id){if(!id)id='top';const p=$('#'+id);if(!p||!p.classList.contains('panel')){id='top';}
+function show(id){if(!id)id='top';const p=$('#'+id);if(!p||!p.classList.contains('panel'))id='top';
  $$('.panel').forEach(x=>x.hidden=x.id!==id);
  $$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===id));
  if(id==='wx'&&map)setTimeout(()=>map.invalidateSize(),0)}
